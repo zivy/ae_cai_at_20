@@ -1,0 +1,17 @@
+A total of 389 papers from 32 countries published.
+
+Citations per paper by venue
+  LNCS 2010-2015: n=147, mean (std) = 10.4 (11.5), median = 6.0
+  HTL 2017-2019: n=53, mean (std) = 37.0 (39.5), median = 23.0
+  CMBBE 2020-2022: n=94, mean (std) = 14.3 (14.8), median = 10.5
+  HTL 2023-2025: n=62, mean (std) = 7.2 (7.6), median = 5.0
+
+Kruskal-Wallis across all four venues: H=54.96, p=7e-12
+
+Mann-Whitney U pairwise tests
+  HTL 2017-2019 > CMBBE 2020-2022 (greater): p=1.85e-06, Holm-adjusted p=7.38e-06
+  HTL 2023-2025 > CMBBE 2020-2022 (greater): p=0.999, Holm-adjusted p=1
+  CMBBE 2020-2022 > LNCS 2010-2015 (greater): p=0.00932, Holm-adjusted p=0.028
+  HTL 2017-2019 > LNCS 2010-2015 (greater): p=9.53e-11, Holm-adjusted p=4.76e-10
+  HTL 2023-2025 > LNCS 2010-2015 (greater): p=0.871, Holm-adjusted p=1
+  HTL 2017-2019 vs HTL 2023-2025 (two-sided): p=4e-11, Holm-adjusted p=2.4e-10

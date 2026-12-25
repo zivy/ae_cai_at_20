@@ -1,0 +1,36 @@
+A total of 33 unique organizers over 16 workshops (2010-2026).
+
+Workshops organized per organizer:
+  Cristian Linte: 15
+  Ziv Yaniv: 12
+  Elvis C.S. Chen: 10
+  Marta Kersten-Oertel: 10
+  Jonathan McLeod: 8
+  Duygu Sarikaya: 7
+  Simon Drouin: 7
+  Qi Dou: 4
+  David R. Holmes III: 3
+  Hongen Liao: 3
+  Pascal Fallavollita: 3
+  John T. Moore: 2
+  Philip Pratt: 2
+  Xiongbiao Luo: 2
+  Adrien Bartoli: 1
+  Daniel Hashimoto: 1
+  Guang-Zhong Yang: 1
+  Guoyan Zheng: 1
+  Jiangliu Wang: 1
+  Ken Masamune: 1
+  Marie-Odile Berger: 1
+  Megha Kalia: 1
+  Mikolaj Kowal: 1
+  P.J. "Eddie" Edwards: 1
+  Peng Liu: 1
+  Purang Abolmaesumi: 1
+  Sharib Ali: 1
+  Stamatia Giannarou: 1
+  Terry M. Peters: 1
+  Xiaochuan Pan: 1
+  Xukun Zhang: 1
+  Yong Fan: 1
+  Yuan Zhang: 1
